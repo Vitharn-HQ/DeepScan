@@ -1,68 +1,15 @@
-# DeepScan 🛡️
+# DeepScan — Vitharn Labs prototype
 
-![React](https://img.shields.io/badge/React-18.2.0-61DAFB?style=flat-square&logo=react)
-![FastAPI](https://img.shields.io/badge/FastAPI-0.104.1-009688?style=flat-square&logo=fastapi)
-![Python](https://img.shields.io/badge/Python-3.11+-3776AB?style=flat-square&logo=python)
-![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
+> Security dashboard simulation. This is not a production service.
 
-> Real-Time Network Intrusion Detection Visualizer
+## Run the isolated UI
 
-DeepScan provides real-time visualization and AI-powered detection of network intrusions for cybersecurity teams.
-
-## ✨ Features
-
-- 🛡️ **Real-time Monitoring** - Live visualization of network packets and connections
-- 🤖 **AI Threat Detection** - Machine learning models for attack pattern recognition
-- 🗺️ **Interactive Network Map** - Visual representation of network topology
-- 🚨 **Smart Alerting** - Context-aware notifications with severity scoring
-- ⚡ **Automated Response** - Instant blocking of malicious IPs
-- 📊 **Historical Analysis** - Timeline view of incidents and patterns
-- 🎨 **Glassmorphism UI** - Modern dark-mode interface for SOC
-
-## 🚀 Tech Stack
-
-### Frontend
-- **React 18.2.0** - UI Framework
-- **Vite 5.0.8** - Build tool
-- **Framer Motion 10.16.4** - Animation library
-- **Lucide React** - Icon library
-
-### Backend
-- **FastAPI 0.104.1** - Python web framework
-- **Uvicorn 0.24.0** - ASGI server
-- **Pydantic 2.5.0** - Data validation
-
-## 📦 Installation
-
-### Frontend
-```bash
+```sh
 cd code/frontend
-npm install
-npm run dev
+npm install --ignore-scripts
+npm run dev -- --host 127.0.0.1
+# Build
+npm run build
 ```
 
-### Backend
-```bash
-cd code/backend
-pip install -r requirements.txt
-python main.py
-```
-
-## 🎯 Usage
-
-1. Start monitoring to view real-time network traffic
-2. Watch for AI-detected threats and alerts
-3. Analyze packet data and connection patterns
-4. Block malicious IPs automatically
-
-## 📄 License
-
-MIT License - see LICENSE file for details
-
-## 🤝 Contributing
-
-Contributions are welcome! Please feel free to submit a Pull Request.
-
----
-
-Built with ❤️ by Vitarn-HQ
+See [audit findings](docs/Labs-Audit.md) for actual implemented capabilities, limits and test evidence. Original design intent remains under docs/Abstract.md. Backend examples, where present, are not required for the browser prototype and are not authorized for production use.
